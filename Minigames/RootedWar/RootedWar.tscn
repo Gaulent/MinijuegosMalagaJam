@@ -8,7 +8,7 @@
 [ext_resource type="Shader" uid="uid://e375u5xlwl78" path="res://Minigames/RootedWar/Shader/expanding_area.gdshader" id="7_6nvqe"]
 [ext_resource type="Texture2D" uid="uid://cl3nb7tni0j2j" path="res://Minigames/RootedWar/Assets/sprites/Level/hierba_abajo_izq.png" id="8_cx4ln"]
 [ext_resource type="Texture2D" uid="uid://bbsfc0vqxj3kv" path="res://Minigames/RootedWar/Assets/sprites/Level/hierba_arriba_izq.png" id="9_2tgso"]
-[ext_resource type="Script" uid="uid://dfnwhhx3y0810" path="res://Minigames/RootedWar/Scripts/ExpandingArea.gd" id="9_cx4ln"]
+[ext_resource type="Script" uid="uid://dfnwhhx3y0810" path="res://Minigames/RootedWar/Scripts/RootedWar_ExpandingArea.gd" id="9_cx4ln"]
 [ext_resource type="Texture2D" uid="uid://c4cjnti8al2ao" path="res://Minigames/RootedWar/Assets/sprites/Level/hierba_arriba_der.png" id="10_aukmt"]
 [ext_resource type="PackedScene" uid="uid://c5m3usxqs2xqk" path="res://Minigames/RootedWar/Scenes/sprout.tscn" id="11_6nvqe"]
 [ext_resource type="PackedScene" uid="uid://85pd336clim0" path="res://Minigames/RootedWar/Scenes/player_1.tscn" id="11_d5ec7"]
@@ -18,7 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://b48uakm4uu63c" path="res://Minigames/RootedWar/Scenes/player_4.tscn" id="14_6nvqe"]
 [ext_resource type="PackedScene" uid="uid://uuro2eni3loa" path="res://Minigames/RootedWar/Scenes/player_3.tscn" id="14_8veko"]
 [ext_resource type="Texture2D" uid="uid://dd7fo44n710nk" path="res://Minigames/RootedWar/Assets/sprites/marcador.png" id="18_aukmt"]
-[ext_resource type="Script" uid="uid://boxjouqsujq38" path="res://Minigames/RootedWar/Scripts/UiManager.gd" id="18_wjcab"]
+[ext_resource type="Script" uid="uid://boxjouqsujq38" path="res://Minigames/RootedWar/Scripts/RootedWar_UiManager.gd" id="18_wjcab"]
 
 [sub_resource type="Resource" id="Resource_eg33a"]
 script = ExtResource("2_4af8l")

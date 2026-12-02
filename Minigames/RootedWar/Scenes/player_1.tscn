@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://85pd336clim0"]
 
-[ext_resource type="Script" uid="uid://jepn7flq60yl" path="res://Minigames/RootedWar/Scripts/Player.gd" id="1_y36je"]
+[ext_resource type="Script" uid="uid://jepn7flq60yl" path="res://Minigames/RootedWar/Scripts/RootedWar_Player.gd" id="1_y36je"]
 [ext_resource type="Texture2D" uid="uid://dcbf81e7nygiy" path="res://Minigames/RootedWar/Assets/sprites/players/red_farmer_spritesheet-Sheet.png" id="2_cfqos"]
 [ext_resource type="Texture2D" uid="uid://bxv1tep84khv6" path="res://Minigames/RootedWar/Assets/sprites/effects/back_pain.png" id="3_0fn2v"]
 
